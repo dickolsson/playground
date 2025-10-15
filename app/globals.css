@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --wine-burgundy: #722f37;
+  --wine-gold: #d4af37;
+  --wine-cream: #f5f5f0;
+  --wine-dark: #2d1b1f;
+  --wine-gray: #4a4a4a;
+}
+
+@theme inline {
+  --color-wine-burgundy: var(--wine-burgundy);
+  --color-wine-gold: var(--wine-gold);
+  --color-wine-cream: var(--wine-cream);
+  --color-wine-dark: var(--wine-dark);
+  --color-wine-gray: var(--wine-gray);
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}
