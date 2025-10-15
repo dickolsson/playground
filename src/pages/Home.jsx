@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 function Home() {
   return (
@@ -69,12 +70,12 @@ function Home() {
           <p className="text-xl lg:text-2xl mb-8 opacity-90">
             Explore our selection of premium wines crafted with care and passion
           </p>
-          <a 
-            href="/wines" 
+          <Link 
+            to="/wines" 
             className="inline-block bg-wine-gold text-wine-dark py-4 px-10 no-underline rounded font-bold text-lg lg:text-xl transition-all hover:bg-[#c19b2e] hover:-translate-y-1"
           >
             View Our Collection
-          </a>
+          </Link>
         </div>
       </section>
     </div>
