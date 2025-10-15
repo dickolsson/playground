@@ -15,7 +15,7 @@ A modern single-page application marketing website for a hypothetical wine maker
 - **React 19** - UI library
 - **React Router DOM** - Client-side routing
 - **Vite** - Build tool and development server
-- **CSS3** - Styling
+- **Tailwind CSS** - Utility-first CSS framework for styling and layout
 
 ## Getting Started
 
