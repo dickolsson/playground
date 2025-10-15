@@ -1,5 +1,4 @@
 import React from 'react'
-import './Wines.css'
 
 function Wines() {
   const wines = [
@@ -60,23 +59,42 @@ function Wines() {
   ]
 
   return (
-    <div className="wines">
-      <div className="wines-header">
-        <h1>Our Wine Collection</h1>
-        <p>Discover the diverse expressions of our terroir through our carefully crafted wines</p>
+    <div className="flex-1 py-8 px-8 bg-[#f9f7f4]">
+      <div className="text-center mb-12 py-8">
+        <h1 className="text-5xl mb-4 text-wine-dark font-serif">
+          Our Wine Collection
+        </h1>
+        <p className="text-xl text-gray-600">
+          Discover the diverse expressions of our terroir through our carefully crafted wines
+        </p>
       </div>
       
-      <div className="wines-grid">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {wines.map((wine) => (
-          <div key={wine.id} className="wine-card">
-            <div className="wine-icon">🍷</div>
-            <h3>{wine.name}</h3>
-            <span className="wine-type">{wine.type}</span>
-            <div className="wine-details">
-              <p><strong>Vintage:</strong> {wine.year}</p>
-              <p><strong>Grapes:</strong> {wine.grapes}</p>
-              <p className="wine-description">{wine.description}</p>
-              <p className="wine-price">{wine.price}</p>
+          <div 
+            key={wine.id} 
+            className="bg-white p-8 rounded-lg shadow-lg transition-all hover:-translate-y-2 hover:shadow-xl"
+          >
+            <div className="text-5xl text-center mb-4">🍷</div>
+            <h3 className="text-3xl mb-2 text-wine-dark font-serif">
+              {wine.name}
+            </h3>
+            <span className="inline-block bg-wine-primary text-white py-1 px-3 rounded-full text-sm mb-4">
+              {wine.type}
+            </span>
+            <div className="mt-4">
+              <p className="my-2 text-gray-700">
+                <strong className="text-wine-dark">Vintage:</strong> {wine.year}
+              </p>
+              <p className="my-2 text-gray-700">
+                <strong className="text-wine-dark">Grapes:</strong> {wine.grapes}
+              </p>
+              <p className="mt-4 leading-relaxed italic border-t border-gray-200 pt-4 text-gray-700">
+                {wine.description}
+              </p>
+              <p className="text-2xl text-wine-gold font-bold mt-4">
+                {wine.price}
+              </p>
             </div>
           </div>
         ))}
