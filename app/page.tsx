@@ -9,7 +9,7 @@ export default function Home() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
           <div className="max-w-3xl">
             <h1 className="text-5xl md:text-7xl font-bold mb-6" style={{ fontFamily: "'Playfair Display', serif" }}>
-              Experience the Essence of Provence
+              Experience the Essence of Provence!
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-gray-200">
               Where tradition meets excellence in every bottle. Discover our handcrafted wines from the heart of Southern France.

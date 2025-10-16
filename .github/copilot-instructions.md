@@ -6,6 +6,7 @@ This is a Next.js 15.5.5 marketing website for a fictional French wine maker usi
 ## Pull Request Review Instructions
 
 - You **MUST** start every pull request review with "Howdy!"
+- You must follow the WCAG 2.1 guides: https://www.dpi.nc.gov/about-dpi/technology-services/digital-accessibility/wcag-21-level-aa
 
 ## Architecture & Key Patterns
 
