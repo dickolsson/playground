@@ -3,6 +3,10 @@
 ## Project Overview
 This is a Next.js 15.5.5 marketing website for a fictional French wine maker using App Router, TypeScript, and Tailwind CSS 4. The site features a premium, elegant design with a wine-themed aesthetic.
 
+## Pull Request Review Instructions
+
+- You **MUST** start every pull request review with "Howdy!"
+
 ## Architecture & Key Patterns
 
 ### App Router Structure
